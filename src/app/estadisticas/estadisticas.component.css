@@ -1,0 +1,190 @@
+body {
+    background: linear-gradient(173deg, #373535, #454444);
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.btn {
+    background: linear-gradient(135deg, #48fccc, #0e9285);
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+.header-container {
+    box-shadow: 0px 0px 10px 8px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(60deg, #26aa87, #0e877b);
+    padding: 10px;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.titulofutlab {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    background-color: #000;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00d7c2;
+}
+
+.section {
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(10deg, #4f4848, #635e5e);
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+}
+
+.deportes-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.equipo-container,
+.estadisticas-section {
+    background: linear-gradient(168deg, #484747, #3a3939);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 700px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.estadisticas-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.estadisticas {
+    text-align: left;
+    margin-top: 10px;
+}
+
+
+.estadisticas p {
+    font-size: 18px;
+    margin: 5px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 6px;
+}
+
+.separator {
+    width: 60%;
+    margin: 30px auto;
+    border-top: 2px solid rgba(72, 252, 204, 0.5);
+}
+
+.separator {
+    width: 60%;
+    margin: 30px auto;
+    border-top: 2px solid rgba(72, 252, 204, 0.5);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(60deg, #26aa87, #0e877b);
+    color: black;
+    font-weight: bold;
+    border-top: 4px solid #00d7c2;
+    text-shadow: 0px 0px 2px rgba(0, 0, 0, 0.5);
+}
+
+.contenedor-principal {
+    background: linear-gradient(173deg, #373535, #454444);
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .estadisticas-section {
+        grid-template-columns: 1fr;
+    }
+}
